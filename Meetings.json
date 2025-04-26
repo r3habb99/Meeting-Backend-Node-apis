@@ -1,0 +1,260 @@
+{
+  "v": 6,
+  "name": "Meetings",
+  "folders": [
+    {
+      "v": 6,
+      "name": "Rooms",
+      "folders": [],
+      "requests": [
+        {
+          "v": "11",
+          "name": "Delete-room-id",
+          "method": "DELETE",
+          "endpoint": "http://localhost:3000/api/rooms/2",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"capacity\": 15\n  \n  \n}"
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Fetch-room-id",
+          "method": "PUT",
+          "endpoint": "http://localhost:3000/api/rooms/1",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"capacity\": 15\n  \n  \n}"
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Create-Rooms",
+          "method": "POST",
+          "endpoint": "http://localhost:3000/api/rooms",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"name\": \"Room-1\", \n  \"capacity\": 10\n  \n}"
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Get-All-Rooms",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/api/rooms",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {}
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "_ref_id": "coll_m9xv8g9z_241876cc-2495-4000-8f22-7ee1284ce9fe"
+    },
+    {
+      "v": 6,
+      "name": "Bookings",
+      "folders": [],
+      "requests": [
+        {
+          "v": "11",
+          "name": "Fetch-Booking-By-Room-id",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/api/bookings/room/1",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Create-Booking",
+          "method": "POST",
+          "endpoint": "http://localhost:3000/api/bookings",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"roomId\": 1, \n  \"date\": \"2023-06-15\", \n  \"startTime\": \"09:00:00\", \n  \"endTime\": \"10:00:00\", \n  \"title\": \"Team Meeting\", \n  \"description\": \"Discuss project updates\"\n}"
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Fetch-Booking-By-Date",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/api/bookings/date/2023-06-15",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Update-Booking",
+          "method": "PUT",
+          "endpoint": "http://localhost:3000/api/bookings/2",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n \"startTime\": \"10:00:00\", \n  \"endTime\": \"11:00:00\"\n}"
+          },
+          "requestVariables": [],
+          "responses": {}
+        },
+        {
+          "v": "11",
+          "name": "Delete-Booking",
+          "method": "DELETE",
+          "endpoint": "http://localhost:3000/api/bookings/2",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {}
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "_ref_id": "coll_m9xv957q_e3922c7b-5e3b-417b-8296-7a5f2dc71a8a"
+    }
+  ],
+  "requests": [
+    {
+      "v": "11",
+      "name": "Check",
+      "method": "GET",
+      "endpoint": "http://localhost:3000/api/",
+      "params": [],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    },
+    {
+      "v": "11",
+      "name": "Check-Health",
+      "method": "GET",
+      "endpoint": "http://localhost:3000/api/health",
+      "params": [],
+      "headers": [],
+      "preRequestScript": "",
+      "testScript": "",
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "body": {
+        "contentType": null,
+        "body": null
+      },
+      "requestVariables": [],
+      "responses": {}
+    }
+  ],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "headers": [],
+  "_ref_id": "coll_m9xuc5lw_072d58a1-3598-45ad-b524-e8941bd7e1d0"
+}

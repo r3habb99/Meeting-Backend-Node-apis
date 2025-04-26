@@ -1,0 +1,58 @@
+ Smart Meeting Room Scheduler
+
+**Note: 
+If you are a backend developer, build only the backend.
+If you are a frontend developer, build only the frontend. Use dummy json data and perform manipulation
+If you are a fullstack developer build a complete frontend and backend.
+
+Project Overview: A web-based application allowing employees to book meeting rooms while preventing scheduling conflicts.
+ 
+## Duration: 2.5 hours
+ 
+## Requirements
+#### Room Management
+- View a list of all available meeting rooms
+- Add new meeting rooms with name and capacity
+- Edit existing room details
+- Delete rooms that are no longer in use
+ 
+#### Booking System
+- Create a new booking by selecting:
+  - Meeting room
+  - Date
+  - Start time
+  - End time
+  - Meeting title (optional)
+  - Meeting description (optional)
+- View all bookings for a specific room
+- View bookings for a specific date
+- Cancel/delete an existing booking
+- Edit an existing booking
+
+
+ 
+#### Validation Rules
+- **Conflict detection:** System must prevent overlapping bookings for the same room
+- **Time validation:** Start time must be before end time
+- **Business hours:** Bookings can only be made during business hours (e.g., 8:00 AM - 6:00 PM)
+- **Duration limits:** Minimum booking time of 30 minutes, maximum of 4 hours
+
+## Tech Stack
+- **Frontend**: React/Next.js
+- **Backend**: Node.js (Express)
+- **Database**: PostgreSQL
+ 
+### 4.3 Priority Features (for 2-hour time constraint)
+1. Room listing
+2. Booking creation with conflict validation
+3. Viewing bookings for a room
+4. Basic UI with form validation
+ 
+### 4.4 Optional Features (if time permits)
+1. User authentication
+2. Room filtering by capacity/amenities
+3. Calendar view of bookings
+4. Email notifications for bookings
+5. Recurring meetings
+
+
